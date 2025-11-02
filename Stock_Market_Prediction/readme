@@ -1,0 +1,129 @@
+Stock Market Prediction and Dashboard (India NSE)
+
+This project focuses on stock price visualization and basic prediction using historical market data from the National Stock Exchange of India (NSE). The application uses data fetched online, processes it, and visualizes interactive price charts through a Streamlit dashboard. It supports stocks such as TCS, Reliance, Infosys, and other NSE-listed companies.
+
+Project Overview
+
+The objective of this project is to create a stock analysis system that:
+
+Fetches live stock data from NSE using Python libraries.
+
+Stores the stock data locally for further use.
+
+Visualizes the stock performance for a given time range.
+
+Provides an interactive interface with real-time data selection.
+
+Serves as a base for future machine learning based stock predictions.
+
+This project demonstrates financial data analysis and dashboard building skills.
+
+Features
+
+Stock data collection for Indian NSE stocks.
+
+Automatic saving of stock data for reusability.
+
+Interactive date filter for historical stock trends.
+
+Real-time chart visualization.
+
+User input for selecting any NSE stock symbol.
+
+Error handling for invalid symbols or missing data.
+
+Tech Stack
+
+Python
+
+Streamlit
+
+Pandas
+
+Plotly
+
+yFinance
+
+Numpy
+
+Input
+
+Users enter the stock symbol of an NSE-listed company. Examples:
+
+RELIANCE
+
+TCS
+
+INFY
+
+HDFCBANK
+
+ADANIENT
+
+The application then fetches the data automatically. No manual data upload is required.
+
+Output
+
+The dashboard displays:
+
+Historical closing price trends of selected stock
+
+Adjustable date range selection
+
+Data preview of processed stock records
+
+Folder Structure
+
+Project contains these directories and files:
+
+data folder for storing downloaded stock data
+
+src folder for scripts used to fetch and save stock data
+
+main app file to run Streamlit dashboard
+
+How It Works
+
+User enters NSE stock name.
+
+Application fetches data from online source.
+
+Data is stored in the data folder.
+
+Dashboard displays interactive charts.
+
+User can filter data by date range.
+
+Future Scope
+
+Implement deep learning models such as LSTM for forecasting.
+
+Add technical indicators such as RSI, MACD and Moving Averages.
+
+Add buy-sell signal suggestions.
+
+Use database instead of CSV files.
+
+Allow multiple stock comparisons in one view.
+
+Add authentication system for user-specific portfolios.
+
+Requirements Installation
+
+Install packages from requirements.txt and run the application using Streamlit command.
+
+Usage Instructions
+
+Install required libraries.
+
+Run the Streamlit application.
+
+Enter NSE stock symbol.
+
+Select desired date range.
+
+View interactive charts and data.
+
+Conclusion
+
+This project creates a simple yet useful stock analysis tool for Indian markets. It is extendable to predictive analytics using machine learning. It is suitable for beginners and students working on finance-based data science projects.
